@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-case-sla-tracker"
+version = "1.0.0"
+description = "Track SOC case response and resolution SLAs by priority, with breach lists and mean time to resolve."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Cyber Legends", email = "info@cyberlegends.org"}]
+keywords = ["soc", "sla", "case-management", "metrics", "mttr"]
+
+[project.scripts]
+soc-case-sla-tracker = "soc_case_sla.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
